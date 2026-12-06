@@ -1,0 +1,141 @@
+{
+  "library": "SLCB Library",
+  "books": [
+    {
+      "isbn": "978-971-0000-03",
+      "title": "Florante at Laura",
+      "author": "Francisco Balagtas",
+      "year": 1838,
+      "copies": 4,
+      "available": true,
+      "subtitle": null,
+      "genres": [
+        "Poetry",
+        "Classic"
+      ],
+      "shelf": {
+        "floor": 2,
+        "section": "Filipiniana"
+      }
+    },
+    {
+      "isbn": "978-971-0000-04",
+      "title": "Noli Me Tangere",
+      "author": "Jose Rizal",
+      "year": 1887,
+      "copies": 3,
+      "available": true,
+      "subtitle": "The Social Cancer",
+      "genres": [
+        "Novel",
+        "Classic"
+      ],
+      "shelf": {
+        "floor": 1,
+        "section": "Filipiniana"
+      }
+    },
+    {
+      "isbn": "978-971-0000-05",
+      "title": "El Filibusterismo",
+      "author": "Jose Rizal",
+      "year": 1891,
+      "copies": 2,
+      "available": false,
+      "subtitle": null,
+      "genres": [
+        "Novel",
+        "Classic"
+      ],
+      "shelf": {
+        "floor": 1,
+        "section": "Filipiniana"
+      }
+    },
+    {
+      "isbn": "978-971-0000-06",
+      "title": "Ibong Adarna",
+      "author": "Anonymous",
+      "year": 1800,
+      "copies": 5,
+      "available": true,
+      "subtitle": null,
+      "genres": [
+        "Fantasy",
+        "Classic"
+      ],
+      "shelf": {
+        "floor": 2,
+        "section": "Literature"
+      }
+    },
+    {
+      "isbn": "978-971-0000-07",
+      "title": "The Little Prince",
+      "author": "Antoine de Saint-Exupery",
+      "year": 1943,
+      "copies": 3,
+      "available": false,
+      "subtitle": "A Children's Story",
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "shelf": {
+        "floor": 1,
+        "section": "Foreign Books"
+      }
+    },
+    {
+      "isbn": "978-971-0000-08",
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "year": 1997,
+      "copies": 6,
+      "available": true,
+      "subtitle": null,
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "shelf": {
+        "floor": 3,
+        "section": "Fiction"
+      }
+    },
+    {
+      "isbn": "978-971-0000-09",
+      "title": "The Art of Programming",
+      "author": "John Smith",
+      "year": 2020,
+      "copies": 4,
+      "available": true,
+      "subtitle": null,
+      "genres": [
+        "Technology",
+        "Education"
+      ],
+      "shelf": {
+        "floor": 3,
+        "section": "Computer Science"
+      }
+    },
+    {
+      "isbn": "978-971-0000-10",
+      "title": "Introduction to Computers",
+      "author": "David Johnson",
+      "year": 2022,
+      "copies": 2,
+      "available": true,
+      "subtitle": "Basic Computer Knowledge",
+      "genres": [
+        "Technology",
+        "Education"
+      ],
+      "shelf": {
+        "floor": 3,
+        "section": "Computer Science"
+      }
+    }
+  ]
+}
