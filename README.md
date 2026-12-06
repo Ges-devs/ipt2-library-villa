@@ -39,25 +39,53 @@ This project is a simple library catalog. It uses JSON to store book information
 
 ## Screenshots
 
-All screenshots are saved in the `screenshots` folder.
+### JSON Files
 
-**JSON Files**
-- `fixed-json.png`
-- `books-json.png`
+**Fixed JSON validation**
 
-**PHP Catalog**
-- `catalog-working.png`
-- `catalog-error.png`
+![Fixed JSON](screenshots/fixed-json.png)
 
-**API Tests in Postman**
-- `postman-api-all-books.png`
-- `postman-api-poetry.png`
-- `postman-api-available.png`
-- `postman-api-combined.png`
+**Books JSON**
 
-**Database Tests in Postman**
-- `postman-database-success.png`
-- `postman-database-error.png`
+![Books JSON](screenshots/books-json.png)
+
+### PHP Catalog
+
+**Working catalog**
+
+![Working Catalog](screenshots/catalog-working.png)
+
+**Invalid JSON error**
+
+![Catalog Error](screenshots/catalog-error.png)
+
+### API Tests in Postman
+
+**All books**
+
+![API All Books](screenshots/postman-api-all-books.png)
+
+**Poetry filter**
+
+![API Poetry](screenshots/postman-api-poetry.png)
+
+**Available books filter**
+
+![API Available](screenshots/postman-api-available.png)
+
+**Combined filters**
+
+![API Combined](screenshots/postman-api-combined.png)
+
+### Database Tests in Postman
+
+**Successful database connection**
+
+![Database Success](screenshots/postman-database-success.png)
+
+**Database connection error**
+
+![Database Error](screenshots/postman-database-error.png)
 
 ## Reflection Questions
 
